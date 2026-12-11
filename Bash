@@ -1,0 +1,2 @@
+mkdir -p docdrift/docdrift docdrift/tests docdrift/sample_project docdrift/.github/workflows
+cd docdrift
